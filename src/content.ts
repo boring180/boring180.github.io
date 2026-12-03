@@ -287,7 +287,7 @@ const en: SiteContent = {
   },
   profile: {
     name: "Borong Xu",
-    title: "Research Assistant at SLAI",
+    title: "Incoming PhD Student at UNSW Sydney",
     focus: "Robotics & Embodied Intelligence",
     email: "borongxu@outlook.com",
     website: "https://boring180.github.io/",
@@ -312,9 +312,18 @@ const en: SiteContent = {
   ],
   projects: [
     {
+      title: "Vision–Language–Action (VLA) Model Training",
+      role: "Research Project, funded by SLAI and HKUST RFL",
+      period: "Dec 2026 - Present",
+      supervisor: "Prof. Ziqi Wang",
+      description:
+        "Working on the data side of training vision–language–action models for robotics.",
+      tags: ["VLA", "Training Data", "Embodied Intelligence"],
+    },
+    {
       title: "LEGO Assembly Understanding",
-      role: "Ongoing Research Project, jointly supervised by HKUST RFL and SLAI",
-      period: "Mar 2026 - Present",
+      role: "Research Project, funded by SLAI and HKUST RFL",
+      period: "Jun 2026 - Nov 2026",
       supervisor: "Prof. Ziqi Wang",
       description:
         "Research on the automatic understanding of LEGO assembly, combining computer vision and planning to recover step-by-step assembly structure from visual instructions and 3D models.",
@@ -426,7 +435,7 @@ const en: SiteContent = {
       organization: "Shenzhen Loop Area Institute (SLAI)",
       location: "Shenzhen, China",
       role: "Research Assistant",
-      period: "Jun 2026 - Present",
+      period: "Jun 2026 - Dec 2026",
       details: ["Research on robotics and embodied intelligence."],
     },
   ],
@@ -542,7 +551,7 @@ const zh: SiteContent = {
   },
   profile: {
     name: "许博容",
-    title: "深圳河套学院（SLAI）研究助理",
+    title: "即将入读新南威尔士大学（UNSW Sydney）博士项目",
     focus: "机器人与具身智能",
     email: "borongxu@outlook.com",
     website: "https://boring180.github.io/",
@@ -565,9 +574,18 @@ const zh: SiteContent = {
   ],
   projects: [
     {
+      title: "视觉–语言–动作（VLA）模型训练",
+      role: "科研项目，由深圳河套学院（SLAI）与香港科技大学机器人建造实验室（RFL）共同资助",
+      period: "2026年12月 - 至今",
+      supervisor: "汪子琦教授",
+      description:
+        "参与面向机器人的视觉–语言–动作模型训练，主要负责训练数据相关工作。",
+      tags: ["VLA", "训练数据", "具身智能"],
+    },
+    {
       title: "乐高装配理解",
-      role: "在研项目，由香港科技大学机器人建造实验室（RFL）与深圳河套学院联合指导",
-      period: "2026年3月 - 至今",
+      role: "科研项目，由深圳河套学院（SLAI）与香港科技大学机器人建造实验室（RFL）共同资助",
+      period: "2026年6月 - 2026年11月",
       supervisor: "汪子琦教授",
       description:
         "研究乐高装配的自动化理解，结合计算机视觉与规划方法，从可视化装配说明与三维模型中还原逐步装配结构。",
@@ -679,7 +697,7 @@ const zh: SiteContent = {
       organization: "深圳河套学院（SLAI）",
       location: "中国深圳",
       role: "研究助理",
-      period: "2026年6月 - 至今",
+      period: "2026年6月 - 2026年12月",
       details: ["从事机器人与具身智能方向的研究工作。"],
     },
   ],
